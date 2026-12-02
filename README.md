@@ -111,6 +111,7 @@ A curated list of useful websites you can use directly from your browser: no dow
 - [Flagpedia](https://flagpedia.net/index): Comprehensive database of world flags with country information and details
 - [GeoTips](https://geotips.net): Educational resource with geography tips for location identification games
 - [Flag Guesser](https://flagguesser.com): Interactive quiz game for testing knowledge of world flags
+- [Ant Games](https://antgames.ai/): Four free no-install browser games including a 3D warship builder & auto-battler, railway bridge physics sim, move-only arena brawler, and orbiting-world space roguelite
 
 ### Wallpapers
 
